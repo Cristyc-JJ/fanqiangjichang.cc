@@ -321,9 +321,9 @@ export const officialBrands: BrandRecord[] = [
     englishName: 'Lightyear',
     slug: 'guangnianti',
     logo: '/images/brands/guangnianti.webp',
-    officialWebsite: 'https://Rumors.gntaff.com/#/?code=5bgItxnH',
-    registrationUrl: 'https://Rumors.gntaff.com/#/?code=5bgItxnH',
-    promotionUrl: 'https://Rumors.gntaff.com/#/?code=5bgItxnH',
+    officialWebsite: 'https://gnt001.gntvipaff.cc/#/?code==5bgItxnH',
+    registrationUrl: 'https://gnt001.gntvipaff.cc/#/?code==5bgItxnH',
+    promotionUrl: 'https://gnt001.gntvipaff.cc/#/?code==5bgItxnH',
     promotionStatus: 'affiliate',
     displayOrder: 3,
     description:
@@ -401,7 +401,7 @@ export const officialBrands: BrandRecord[] = [
       '光年梯具备鲜明的技术差异化：全线 VLESS/Trojan/Hysteria2 现代协议栈 + IPLC 物理专线 + 1x 倍率，叠加 GNT80 8 折码后入门成本极低，适合看重协议先进性与专线稳定性的用户。',
     rankingCategories: ['stable', 'value', 'monthly', 'dedicated'],
     dataSources: [
-      { label: '光年梯官方注册入口与公开套餐核验', url: 'https://Rumors.gntaff.com/#/?code=5bgItxnH', checkedAt: '2026-12-06' },
+      { label: '光年梯官方注册入口与公开套餐核验', url: 'https://gnt001.gntvipaff.cc/#/?code==5bgItxnH', checkedAt: '2026-12-06' },
       { label: '第三方公开评测档案交叉核验（gaosuvpn.org / jichangssr.vip）', checkedAt: '2026-12-06' },
     ],
     verificationStatus: 'verified',
