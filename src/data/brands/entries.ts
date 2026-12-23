@@ -8,9 +8,9 @@ export const officialBrands: BrandRecord[] = [
     englishName: 'EdgeNova',
     slug: 'bianyuanjiedian',
     logo: '/images/brands/bianyuanjiedian.webp',
-    officialWebsite: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
-    registrationUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
-    promotionUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    officialWebsite: '/go/bianyuanjiedian/',
+    registrationUrl: '/go/bianyuanjiedian/',
+    promotionUrl: '/go/bianyuanjiedian/',
     promotionStatus: 'affiliate',
     displayOrder: 1,
     description:
@@ -144,7 +144,7 @@ export const officialBrands: BrandRecord[] = [
       '边缘节点作为全站主推品牌，在全线 IPLC 专线、1x 透明倍率、不限设备数与 ¥89/年 限时年付、¥168/200GB 不限时流量套餐的组合上表现均衡，适合作为主力办公与备用按量首选之一。',
     rankingCategories: ['stable', 'value', 'monthly', 'dedicated'],
     dataSources: [
-      { label: '边缘节点官方注册入口与公开套餐核验', url: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9', checkedAt: '2026-12-06' },
+      { label: '边缘节点官方注册入口与公开套餐核验', url: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9', checkedAt: '2026-12-23' },
       { label: '第三方公开评测档案交叉核验（gaosuvpn.org / jichangssr.vip）', checkedAt: '2026-12-06' },
     ],
     verificationStatus: 'verified',
